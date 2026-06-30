@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Travel Explorer</title>
+<meta name="description" content="Premium travel landing page">
+<style>
+:root{--b:#0A3D62;--a:#F4B400;--s:#4DA8DA}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#f8f9fa;color:#234;scroll-behavior:smooth}
+header{position:fixed;top:0;width:100%;display:flex;justify-content:space-between;padding:18px 8%;background:rgba(10,61,98,.8);backdrop-filter:blur(8px);color:#fff}
+nav a{color:#fff;margin:0 10px;text-decoration:none}
+.hero{height:100vh;display:grid;place-items:center;text-align:center;color:#fff;background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80') center/cover}
+.btn{padding:12px 22px;border-radius:30px;background:var(--a);color:#000;text-decoration:none;font-weight:bold;margin:6px;display:inline-block}
+section{padding:80px 8%}h2{text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 10px 25px rgba(0,0,0,.1);transition:.3s}
+.card:hover{transform:translateY(-8px)}
+.card img{width:100%;height:180px;object-fit:cover}
+footer{background:var(--b);color:#fff;text-align:center;padding:30px}
+input,textarea,select{width:100%;padding:10px;margin:8px 0}
+button{padding:12px 20px;background:var(--b);color:#fff;border:none;border-radius:8px}
+</style>
+</head>
+<body>
+<header><strong>Travel Explorer</strong><nav><a href="#dest">Destinations</a><a href="#tours">Tours</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav></header>
+<section class="hero"><div><h1>Explore the World with Travel Explorer</h1><p>Discover unforgettable destinations and luxury experiences.</p><a class="btn" href="#dest">Explore</a><a class="btn" href="#contact">Book</a></div></section>
+<section id="dest"><h2>Featured Destinations</h2><div class="grid">
+<div class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80"><div style="padding:18px"><h3>Switzerland</h3><p>From $999 • ⭐4.9</p></div></div>
+<div class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1493558103817-58b2924bce98?auto=format&fit=crop&w=800&q=80"><div style="padding:18px"><h3>Italy</h3><p>From $899 • ⭐4.8</p></div></div>
+<div class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80"><div style="padding:18px"><h3>Japan</h3><p>From $1199 • ⭐5.0</p></div></div>
+</div></section>
+<section id="tours"><h2>Popular Tours</h2><div class="grid"><div class="card"><div style="padding:18px"><h3>7-Day Alps</h3><p>Luxury guided adventure.</p></div></div><div class="card"><div style="padding:18px"><h3>Rome Explorer</h3><p>Historic landmarks.</p></div></div><div class="card"><div style="padding:18px"><h3>Tokyo Lights</h3><p>Modern meets tradition.</p></div></div></div></section>
+<section id="gallery"><h2>Gallery</h2><div class="grid">
+<img loading="lazy" src="https://picsum.photos/500/350?1"><img loading="lazy" src="https://picsum.photos/500/350?2"><img loading="lazy" src="https://picsum.photos/500/350?3">
+</div></section>
+<section id="contact"><h2>Contact</h2><form><input placeholder="Name"><input type="email" placeholder="Email"><select><option>Destination Interest</option></select><textarea placeholder="Message"></textarea><button>Send</button></form></section>
+<footer>© 2026 Travel Explorer</footer>
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.onclick=e=>{e.preventDefault();document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'})});
+</script>
+</body></html>
